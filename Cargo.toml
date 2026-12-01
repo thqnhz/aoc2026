@@ -1,0 +1,13 @@
+[workspace]
+resolver = "3"
+members = ["crates/day1"]
+
+[workspace.package]
+version = "2026.12.1"
+edition = "2024"
+authors = ["ZyubyL <zyubyl@gmail.com>"]
+license-file = "LICENSE"
+readme = "README.md"
+
+[workspace.dependencies]
+# No external crates allowed
