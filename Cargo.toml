@@ -1,9 +1,9 @@
 [workspace]
 resolver = "3"
-members = ["crates/day1"]
+members = ["crates/day1", "crates/day2", "crates/shared"]
 
 [workspace.package]
-version = "2026.12.1"
+version = "2026.12.2"
 edition = "2024"
 authors = ["ZyubyL <zyubyl@gmail.com>"]
 license-file = "LICENSE"
@@ -11,3 +11,5 @@ readme = "README.md"
 
 [workspace.dependencies]
 # No external crates allowed
+
+shared = { path = "crates/shared" }

@@ -4,4 +4,18 @@ version = 4
 
 [[package]]
 name = "day1"
-version = "2026.12.1"
+version = "2026.12.2"
+dependencies = [
+ "shared",
+]
+
+[[package]]
+name = "day2"
+version = "2026.12.2"
+dependencies = [
+ "shared",
+]
+
+[[package]]
+name = "shared"
+version = "2026.12.2"

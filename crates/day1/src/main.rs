@@ -1,9 +1,7 @@
 use std::collections::BTreeMap;
-use std::fs;
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
-    let file_path = "crates/day1/input.txt";
-    let content = fs::read_to_string(file_path).expect("cannot read input.txt");
+    let content = shared::read_file("crates/day1/input.txt".into());
     let mut input = content.split('\n');
 
     let mut map = BTreeMap::<u64, usize>::new();
