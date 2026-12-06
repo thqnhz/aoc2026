@@ -1,0 +1,10 @@
+[package]
+name = "day6"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license-file.workspace = true
+readme.workspace = true
+
+[dependencies]
+shared.workspace = true

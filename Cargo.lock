@@ -40,6 +40,9 @@ dependencies = [
 [[package]]
 name = "day6"
 version = "2026.12.2"
+dependencies = [
+ "shared",
+]
 
 [[package]]
 name = "shared"
